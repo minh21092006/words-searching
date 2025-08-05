@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var words1=["dog", "elephant", "frog"];
+        var words2=["con cho", "con voi", "con ếch"];
+        var w=prompt("Enter a word to translate:");
+        var index = words1.indexOf(w);
+        if (index !== -1) {
+            alert("The translation of '" + w + "' is: " + words2[index]);
+        } else {
+            alert("Word not found in the dictionary.");
+        }
+    </script>
+</body>
+</html>
